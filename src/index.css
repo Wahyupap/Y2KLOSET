@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --color-y2k-blush: #EED7E1;
+  --color-y2k-mauve: #A46580;
+  --color-y2k-mauve-deep: #8A4E68;
+  --color-y2k-lilac: #E5D9EC;
+  --color-y2k-ink: #2C1C25;
+  --color-y2k-muted: #765E6B;
+  --color-y2k-chrome: #C9CFD9;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    color: #2C1C25;
+    background-color: #EFE2E8;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.y2k-canvas-bg {
+  background-color: #F2E6EB;
+  background-image:
+    radial-gradient(circle at 14% 12%, rgba(255, 255, 255, 0.72) 0%, transparent 38%),
+    radial-gradient(circle at 86% 10%, rgba(217, 198, 229, 0.72) 0%, transparent 42%),
+    radial-gradient(circle at 82% 82%, rgba(235, 198, 217, 0.65) 0%, transparent 44%),
+    radial-gradient(circle at 14% 85%, rgba(229, 217, 236, 0.75) 0%, transparent 42%),
+    linear-gradient(155deg, #F6ECF0 0%, #EADFE9 50%, #F2E3EB 100%);
+  background-attachment: fixed;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Glossy Chrome Pearl Surface (Nav bars, secondary buttons, icon spheres) */
+.chrome-surface {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F4E9EE 52%, #E3CFD9 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    0 4px 12px rgba(130, 86, 108, 0.12);
+}
+
+/* Glossy Dusty-Mauve Y2K Pill CTA */
+.mauve-pill {
+  background: linear-gradient(180deg, #BA7E98 0%, #9E607A 100%);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.45),
+    0 6px 16px rgba(138, 78, 104, 0.28);
+}
+.mauve-pill:hover {
+  background: linear-gradient(180deg, #B1728D 0%, #8E526C 100%);
+}
+
+/* Soft Frosted Y2K Card */
+.y2k-glass-card {
+  background: linear-gradient(165deg, rgba(255, 252, 253, 0.9) 0%, rgba(247, 236, 241, 0.84) 100%);
+  backdrop-filter: blur(12px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.85),
+    0 10px 28px rgba(126, 84, 106, 0.08);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

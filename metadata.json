@@ -1,0 +1,8 @@
+{
+  "name": "Y2KLOSET",
+  "description": "Your Style, Your Era — Y2K fashion marketplace, AI outfit stylist, and mix-and-match lookbook studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
